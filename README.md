@@ -14,11 +14,11 @@ One install gives you:
 In Claude Code:
 
 ```
-/plugin marketplace add <github-owner>/<repo>
+/plugin marketplace add ad-radar/claude-plugin
 /plugin install ad-radar@ad-radar
 ```
 
-Replace `<github-owner>/<repo>` with the GitHub repository that hosts this folder. To install from a local copy instead, pass the folder path:
+To install from a local copy instead, pass the folder path:
 
 ```
 /plugin marketplace add /path/to/this/folder
@@ -28,7 +28,7 @@ Replace `<github-owner>/<repo>` with the GitHub repository that hosts this folde
 The same commands work from your shell:
 
 ```
-claude plugin marketplace add <github-owner>/<repo>
+claude plugin marketplace add ad-radar/claude-plugin
 claude plugin install ad-radar@ad-radar
 ```
 
