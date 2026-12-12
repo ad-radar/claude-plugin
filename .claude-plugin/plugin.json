@@ -21,5 +21,6 @@
   "documentationUrl": "https://ad-radar.dev/mcp",
   "supportUrl": "https://ad-radar.dev/support",
   "privacyPolicyUrl": "https://ad-radar.dev/privacy",
-  "termsOfServiceUrl": "https://ad-radar.dev/terms"
+  "termsOfServiceUrl": "https://ad-radar.dev/terms",
+  "license": "MIT"
 }
