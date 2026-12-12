@@ -1,0 +1,25 @@
+{
+  "name": "ad-radar",
+  "displayName": "Ad Radar",
+  "version": "0.1.0",
+  "description": "Connects Claude Code to the Ad Radar MCP server (winning Meta ads with $50k or more in estimated spend) and adds workflows to write an ad from the closest winners, research a competitor or niche, brief a creative team on this week's winners, and turn one winning ad into a brief for your product.",
+  "author": {
+    "name": "Ad Radar",
+    "email": "hello@ad-radar.dev",
+    "url": "https://ad-radar.dev"
+  },
+  "homepage": "https://ad-radar.dev/mcp",
+  "keywords": [
+    "meta-ads",
+    "facebook-ads",
+    "instagram-ads",
+    "ad-research",
+    "creative-strategy",
+    "ad-copy",
+    "mcp"
+  ],
+  "documentationUrl": "https://ad-radar.dev/mcp",
+  "supportUrl": "https://ad-radar.dev/support",
+  "privacyPolicyUrl": "https://ad-radar.dev/privacy",
+  "termsOfServiceUrl": "https://ad-radar.dev/terms"
+}

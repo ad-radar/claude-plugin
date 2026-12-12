@@ -1,0 +1,18 @@
+{
+  "name": "ad-radar",
+  "description": "The Ad Radar plugin for Claude Code: the Ad Radar MCP server plus ready-made workflows for research on winning Meta ads.",
+  "owner": {
+    "name": "Ad Radar",
+    "email": "hello@ad-radar.dev",
+    "url": "https://ad-radar.dev"
+  },
+  "plugins": [
+    {
+      "name": "ad-radar",
+      "source": "./",
+      "description": "Ad Radar MCP server (winning Meta ads with $50k or more in estimated spend) and five skills: setup, write-ad-from-winners, competitor-ad-research, weekly-winners-brief, swipe-a-winner.",
+      "category": "marketing",
+      "tags": ["meta-ads", "ad-research", "creative-strategy", "mcp"]
+    }
+  ]
+}

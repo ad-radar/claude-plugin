@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ad-radar": {
+      "type": "http",
+      "url": "https://app.ad-radar.dev/api/mcp"
+    }
+  }
+}
